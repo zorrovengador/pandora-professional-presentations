@@ -1,0 +1,21 @@
+# Local validation artifacts
+skillspector-report.json
+skillspector-recursive-report.json
+
+# Credentials and tenant state
+.env
+.env.*
+auth.json
+*.token
+*.pem
+*.key
+state.db
+sessions/
+memories/
+logs/
+workspace/
+
+# Tool caches
+.venv/
+__pycache__/
+.DS_Store
