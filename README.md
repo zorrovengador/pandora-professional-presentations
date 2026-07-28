@@ -31,7 +31,24 @@ hermes skills inspect \
   https://raw.githubusercontent.com/zorrovengador/pandora-professional-presentations/main/SKILL.md
 ```
 
-## Install
+## Install the complete skill
+
+Clone the repository into the active Hermes profile so the linked references and template are preserved:
+
+```bash
+HERMES_HOME="${HERMES_HOME:-$HOME/.hermes}"
+git clone --depth 1 \
+  https://github.com/zorrovengador/pandora-professional-presentations.git \
+  "$HERMES_HOME/skills/pandora-professional-presentations"
+```
+
+If it is already installed, update it with:
+
+```bash
+git -C "${HERMES_HOME:-$HOME/.hermes}/skills/pandora-professional-presentations" pull --ff-only
+```
+
+A core-only installation from the raw `SKILL.md` is also possible, but it omits `references/` and `templates/`:
 
 ```bash
 hermes skills install \

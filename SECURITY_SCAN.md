@@ -10,7 +10,7 @@
 
 ## Finding review
 
-The recursive scan produced one LOW-confidence finding in the standard MIT license phrase “INCLUDING BUT NOT LIMITED TO”. It was classified as possible scope creep. The phrase is legal warranty language in `LICENSE`; it does not instruct an agent or expand tool authority. It is therefore a reviewed false positive.
+The recursive scan produced one LOW-confidence finding in standard MIT warranty language inside `LICENSE`. It was classified as possible scope creep. The phrase is legal warranty language; it does not instruct an agent or expand tool authority. It is therefore a reviewed false positive.
 
 The `SKILL.md`-only scan returned score 0, severity LOW, recommendation SAFE, and zero findings.
 
