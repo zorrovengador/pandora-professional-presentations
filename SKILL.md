@@ -206,6 +206,14 @@ Tie the narrative to the client's stated problem, desired outcome, scope, proof,
 
 ## Dependencies and Companion Skills
 
+## Executive training: architecture before slides
+
+For executive-training decks, use `arquitecto-programas-ejecutivos` first to establish the business problem, audience, observable outcomes, scope and module logic. This skill begins only after that architecture is approved or explicitly supplied, then turns the approved program into professional, editable presentation materials with rendered visual QA.
+
+This separation is intentional: the program architect decides **what the training should accomplish**; Pandora Professional Presentations decides **how the approved program is communicated and delivered visually**.
+
+## Dependencies and Companion Skills
+
 This skill is the orchestration and quality standard. It benefits from:
 
 - `powerpoint` or `pptx` for native PowerPoint authoring;
